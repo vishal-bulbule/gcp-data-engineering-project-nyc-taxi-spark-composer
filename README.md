@@ -2,7 +2,15 @@
 
 An end to end data engineering project on Google Cloud. A PySpark job on **Managed Service for Apache Spark** (serverless batches, formerly Dataproc Serverless) reads NYC yellow-taxi trip files from Cloud Storage, answers one business question, and writes the result to **BigQuery**. An **Apache Airflow 3 DAG on Cloud Composer 3** runs it every month, checks the answer, and records one row per run so you can compare volume, time and cost between runs.
 
-Video walkthrough (build, the real failure and its fix, cost per run, cleanup): **TechTrapture on YouTube, "GCP Data Engineering Project End to End | 48M Taxi Trips"** (https://youtu.be/w9gzaMSX89k).
+## Video walkthrough
+
+The build, the real failure and its fix, cost per run, and cleanup:
+
+<div align="center">
+<a href="https://www.youtube.com/watch?v=w9gzaMSX89k"><img src="assets/video-thumbnail.jpg" width="560" alt="End-to-End Google Cloud Data Engineering Project | Process &amp; Analyze 48 Million Taxi Trips"/></a><br/>
+<b><a href="https://www.youtube.com/watch?v=w9gzaMSX89k">End-to-End Google Cloud Data Engineering Project | Process &amp; Analyze 48 Million Taxi Trips</a></b><br/>
+<sub>TechTrapture on YouTube</sub>
+</div>
 
 **The question this project answers:** where and when is cab demand highest in New York?
 
